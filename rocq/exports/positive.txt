@@ -1,0 +1,6 @@
+# Step 1: binary positive numbers, two structural functions on them, and one proof.
+module CompCert4Lean.Foundation.Numbers
+const CompCert4Lean.Foundation.Numbers.Rocq.Coq.Numbers.BinNums.positive
+const CompCert4Lean.Foundation.Numbers.Rocq.Coq.PArith.BinPos.Pos.succ
+const CompCert4Lean.Foundation.Numbers.Rocq.Coq.PArith.BinPos.Pos.pred_double
+const _private.CompCert4Lean.Foundation.Numbers.0.CompCert4Lean.Foundation.Numbers.Rocq.Coq.PArith.BinPos.Pos.succ_pred_double
